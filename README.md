@@ -16,11 +16,14 @@ firmware from QNAP and throw it away after the run.
 
 ## Models
 
-| Model | QTS |
-|---|---|
-| TS-419P | 4.3.3 |
+| Model | QTS | What the test does |
+|---|---|---|
+| TS-419P | 4.3.3 | opens the firmware and checks its sums, no more yet |
 
 Alpine has no packages for this architecture, so they are built from source.
+
+The tests run after a change, and once a week with the newest firmware and the
+newest packages of Alpine.
 
 ## Licence
 
